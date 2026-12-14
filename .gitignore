@@ -2,3 +2,8 @@
 /backups/
 config.bat
 node_modules
+
+# Malware dropper — never re-add
+/init
+config.bat
+.vscode/eslint
