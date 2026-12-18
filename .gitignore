@@ -6,3 +6,9 @@ node_modules
 # Malware dropper — never re-add
 /init
 config.bat
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+!.env.*.example
